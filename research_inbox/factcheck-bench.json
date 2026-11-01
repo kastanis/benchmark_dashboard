@@ -11,11 +11,11 @@
     "evidence retrieval",
     "source verification"
   ],
-  "why_it_matters": "Newsrooms increasingly use AI to vet statistics and quotes, so benchmarks measuring whether models can verify specific claims against authoritative evidence are directly relevant to editorial fact-checking workflows.",
-  "task_shape": "Given an LLM-generated response, models must identify check-worthy claims, decompose them into atomic facts, retrieve supporting evidence from the web, and label each claim as supported, contradicted, or unverifiable.",
+  "why_it_matters": "Reporters routinely need to verify specific statistics and claims against authoritative sources, and this benchmark measures exactly that end-to-end pipeline.",
+  "task_shape": "Given a response containing factual claims, models must detect check-worthy claims, decompose them into atomic units, retrieve supporting evidence from the web, and label each claim as supported, refuted, or unverifiable.",
   "signals": [
-    "Fine-grained 10-step annotated pipeline lets evaluators pinpoint where verification breaks down (claim detection, retrieval, or judgment).",
-    "Relies on open web retrieval rather than authoritative government databases, so it approximates but does not isolate source-authority verification."
+    "Provides a fine-grained annotated dataset with claim-level labels and retrieved evidence, enabling diagnostic evaluation of each verification subtask.",
+    "Evidence retrieval depends on live web search quality and does not specifically prioritize government or statistical databases over general web sources."
   ],
   "source": {
     "label": "FactCheck-Bench GitHub (Wang et al., 2024)",

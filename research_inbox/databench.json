@@ -1,25 +1,25 @@
 {
   "id": "databench",
   "name": "DataBench",
-  "category": "Analysis code",
+  "category": "Tables",
   "status": "Active",
   "year": 2024,
   "journalism_relevance": 5,
   "difficulty": "Hard",
   "capabilities": [
     "tabular QA",
-    "data loading",
-    "reasoning",
-    "narrative summary"
+    "multi-step reasoning",
+    "numeric analysis",
+    "dataset loading"
   ],
-  "why_it_matters": "Data journalists routinely load CSVs, reason over them, and write accurate summaries—exactly the end-to-end workflow this benchmark evaluates.",
-  "task_shape": "Models are given real-world tabular datasets and natural-language questions, and must load the data, reason over rows/columns, and return factual answers grounded in the table.",
+  "why_it_matters": "Mirrors the reporter workflow of loading a real dataset and extracting a defensible answer, directly testing whether a model can support data-driven stories.",
+  "task_shape": "Models must answer natural-language questions over 65 real-world tabular datasets spanning multiple domains, producing typed answers (boolean, number, category, list) that require loading, filtering, and reasoning across columns.",
   "signals": [
-    "Uses 65 real-world datasets across diverse domains with typed answer categories that make grading unambiguous.",
-    "Focuses on question answering rather than full narrative generation, so long-form summary quality is only partially tested."
+    "Uses heterogeneous real-world datasets rather than synthetic tables, so results reflect messy journalism-style data.",
+    "Scoring targets short typed answers, so it does not directly measure the quality of a written narrative or summary."
   ],
   "source": {
-    "label": "DataBench (LREC-COLING 2024)",
+    "label": "Grijalba et al., DataBench (LREC-COLING 2024)",
     "url": "https://aclanthology.org/2024.lrec-main.1179/"
   }
 }

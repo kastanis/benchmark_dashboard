@@ -8,18 +8,18 @@
   "difficulty": "Hard",
   "capabilities": [
     "hypothesis discovery",
-    "data analysis",
-    "multi-step reasoning",
-    "CSV exploration"
+    "data exploration",
+    "statistical reasoning",
+    "multi-step analysis"
   ],
-  "why_it_matters": "Mirrors the core data journalism workflow of surfacing a defensible finding from a messy real-world dataset.",
-  "task_shape": "Given a natural language research goal and one or more CSV datasets, the model must autonomously explore the data and produce a structured hypothesis that matches a gold discovery.",
+  "why_it_matters": "Mirrors the core data journalism workflow of surfacing a non-obvious finding from a messy dataset without being told what to look for.",
+  "task_shape": "Given a dataset and a high-level research goal, the model must perform multi-step data analysis to discover and articulate a verifiable hypothesis or finding.",
   "signals": [
-    "Covers 264 real tasks across sociology, biology, economics and other domains with gold-standard hypotheses for evaluation.",
-    "Top agents score only around 25% on hypothesis discovery, and the fixed hypothesis format may not capture the narrative judgement a reporter would apply."
+    "Covers 264 real tasks across six domains (sociology, biology, economics, etc.) drawn from published findings, so discoveries are grounded in truth.",
+    "Even top LLM agents score around 25% on discovery accuracy, and the open-ended format makes automated grading imperfect."
   ],
   "source": {
-    "label": "DiscoveryBench (AI2, GitHub)",
+    "label": "DiscoveryBench (AI2 / GitHub)",
     "url": "https://github.com/allenai/discoverybench"
   }
 }

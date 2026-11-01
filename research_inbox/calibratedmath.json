@@ -2,23 +2,23 @@
   "id": "calibratedmath",
   "name": "CalibratedMath",
   "category": "Factuality",
-  "status": "Established",
+  "status": "Watchlist",
   "year": 2022,
   "journalism_relevance": 0.8,
   "difficulty": "Hard",
   "capabilities": [
-    "uncertainty expression",
+    "verbalized uncertainty",
     "calibration",
-    "verbalized confidence"
+    "hedging"
   ],
-  "why_it_matters": "Reporters need AI tools that flag when they are unsure so non-expert users do not treat confident-sounding answers as verified facts.",
-  "task_shape": "Models answer arithmetic questions across varied difficulty levels and must express calibrated confidence in their answers, either as numeric probabilities or in natural language words, which are then scored against actual accuracy.",
+  "why_it_matters": "Reporters relying on AI need its confidence signals to track actual accuracy so they know when to double-check a claim.",
+  "task_shape": "Models answer arithmetic questions across varying difficulty and must express calibrated confidence in words or numbers; evaluation compares stated confidence against observed correctness.",
   "signals": [
-    "Directly measures whether a model's stated confidence matches its real accuracy, a key safety property for newsroom use.",
-    "Limited to math problems, so results may not generalize to confidence calibration in open-ended research or fact-checking."
+    "Directly measures whether verbalized uncertainty aligns with real accuracy, a prerequisite for safe non-expert use.",
+    "Limited to math problems, so it does not test calibration on open-ended journalistic claims or sourcing."
   ],
   "source": {
-    "label": "Lin, Hilton, Evans — Teaching Models to Express Their Uncertainty in Words (arXiv)",
+    "label": "Lin, Hilton, Evans — Teaching Models to Express Their Uncertainty in Words",
     "url": "https://arxiv.org/abs/2205.14334"
   }
 }
