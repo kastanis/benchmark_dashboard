@@ -7,19 +7,19 @@
   "journalism_relevance": 5,
   "difficulty": "Hard",
   "capabilities": [
-    "hypothesis discovery",
-    "data exploration",
-    "statistical reasoning",
-    "multi-step analysis"
+    "data-driven discovery",
+    "hypothesis generation",
+    "multi-step analysis",
+    "CSV reasoning"
   ],
-  "why_it_matters": "Mirrors the core data journalism workflow of surfacing a non-obvious finding from a messy dataset without being told what to look for.",
-  "task_shape": "Given a dataset and a high-level research goal, the model must perform multi-step data analysis to discover and articulate a verifiable hypothesis or finding.",
+  "why_it_matters": "Finding the story buried in a messy dataset is core data journalism work, and this benchmark directly measures whether LLM agents can surface non-obvious findings from real tabular data.",
+  "task_shape": "Given a dataset (often multiple CSVs) and a high-level research goal, the model must plan and execute an analysis workflow and produce a hypothesis stated in a structured form (context, variables, relationship) that is scored against a verified ground-truth finding.",
   "signals": [
-    "Covers 264 real tasks across six domains (sociology, biology, economics, etc.) drawn from published findings, so discoveries are grounded in truth.",
-    "Even top LLM agents score around 25% on discovery accuracy, and the open-ended format makes automated grading imperfect."
+    "Covers 264 tasks across six real domains (sociology, biology, economics, etc.) drawn from published analyses, so findings reflect genuine research questions.",
+    "Scoring reduces discoveries to structured hypothesis tuples, which can miss nuanced or alternative but valid framings a journalist might choose."
   ],
   "source": {
-    "label": "DiscoveryBench (AI2 / GitHub)",
+    "label": "DiscoveryBench (Allen AI, GitHub)",
     "url": "https://github.com/allenai/discoverybench"
   }
 }

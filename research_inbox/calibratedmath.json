@@ -7,18 +7,18 @@
   "journalism_relevance": 0.8,
   "difficulty": "Hard",
   "capabilities": [
-    "verbalized uncertainty",
-    "calibration",
-    "hedging"
+    "uncertainty expression",
+    "verbalized confidence",
+    "calibration"
   ],
-  "why_it_matters": "Reporters relying on AI need its confidence signals to track actual accuracy so they know when to double-check a claim.",
-  "task_shape": "Models answer arithmetic questions across varying difficulty and must express calibrated confidence in words or numbers; evaluation compares stated confidence against observed correctness.",
+  "why_it_matters": "Reporters relying on AI need models that flag shaky answers in plain language so non-experts can decide when to verify before publishing.",
+  "task_shape": "Models answer arithmetic questions and must express their confidence in natural language (e.g., 'very likely', '90%'); outputs are scored for calibration against actual accuracy across distribution shifts.",
   "signals": [
-    "Directly measures whether verbalized uncertainty aligns with real accuracy, a prerequisite for safe non-expert use.",
-    "Limited to math problems, so it does not test calibration on open-ended journalistic claims or sourcing."
+    "Directly measures whether a model's stated confidence tracks its real accuracy, which maps to how a journalist would interpret hedged answers.",
+    "Limited to math-style tasks, so results may not generalize to open-ended fact-checking or document analysis."
   ],
   "source": {
-    "label": "Lin, Hilton, Evans — Teaching Models to Express Their Uncertainty in Words",
+    "label": "Lin, Hilton, Evans — 'Teaching Models to Express Their Uncertainty in Words' (arXiv)",
     "url": "https://arxiv.org/abs/2205.14334"
   }
 }

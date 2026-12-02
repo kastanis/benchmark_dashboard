@@ -9,16 +9,16 @@
   "capabilities": [
     "claim extraction",
     "evidence retrieval",
-    "fact verification"
+    "verifiability scoring"
   ],
-  "why_it_matters": "Newsrooms need reliable ways to check whether AI-generated claims and statistics can be substantiated against authoritative online sources.",
-  "task_shape": "Extracts verifiable claims from long-form model outputs, retrieves web evidence via search, and scores each claim as supported or unsupported to produce a factual precision and recall metric.",
+  "why_it_matters": "Fact-checking statistical claims against authoritative sources is core newsroom work, and VeriScore evaluates whether models surface verifiable claims with supporting evidence.",
+  "task_shape": "Models generate long-form text; the benchmark extracts verifiable claims, searches the web for evidence, and scores what fraction of claims are supported by retrieved sources.",
   "signals": [
-    "Focuses on verifiable claims in long-form generation rather than short QA, closer to real reporting workflows.",
-    "Relies on web search snippets as ground truth, so quality depends on retrieval and may miss claims requiring paywalled or database sources."
+    "Uses live web search for evidence rather than a frozen corpus, better reflecting how reporters verify facts.",
+    "Scoring depends on search quality and judge models, so results can drift as retrieval stacks and sources change."
   ],
   "source": {
-    "label": "VeriScore GitHub (Song et al., EMNLP 2024)",
+    "label": "VeriScore GitHub (Jacobson et al.)",
     "url": "https://github.com/Yixiao-Song/VeriScore"
   }
 }
